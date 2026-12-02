@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shaxsiy portfolio: men haqimda, loyihalar va bog‘lanish.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%23ae4329%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2247%22%20text-anchor%3D%22middle%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2246%22%20fill%3D%22white%22%3EP%3C%2Ftext%3E%3C%2Fsvg%3E">
+  <title>Ismingiz — Shaxsiy portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a href="#main-content">Asosiy mazmunga o‘tish</a>
+
+  <header class="site-header">
+    <nav class="navbar" aria-label="Asosiy navigatsiya">
+      <a class="navbar-brand" href="#hero">Portfolio</a>
+      <button class="menu-toggle" type="button" aria-controls="primary-navigation"
+        aria-expanded="false" aria-label="Menyuni ochish" hidden>
+        <span class="hamburger" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>Menyu</span>
+      </button>
+      <ul id="primary-navigation" class="navbar-links">
+        <li><a href="#hero">Bosh sahifa</a></li>
+        <li><a href="#about">Men haqimda</a></li>
+        <li><a href="#projects">Loyihalar</a></li>
+        <li><a href="#contact">Bog‘lanish</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Ism va kasbni o‘zingiz haqingizdagi ma‘lumotlar bilan almashtiring. -->
+    <section id="hero" class="hero" aria-labelledby="hero-title">
+      <p>Shaxsiy portfolioga xush kelibsiz!</p>
+      <h1 id="hero-title">Ismingiz Familiyangiz</h1>
+      <p class="hero-profession">Kasbingiz yoki mutaxassisligingiz</p>
+      <p>Bu yerga o‘zingiz va faoliyatingiz haqida qisqa tanishtiruv yoziladi.</p>
+      <a class="button" href="#contact">Bog‘lanish</a>
+    </section>
+
+    <section id="about" class="about" aria-labelledby="about-title">
+      <h2 id="about-title">Men haqimda</h2>
+      <p>Bu yerga tajribangiz, asosiy ko‘nikmalaringiz va qanday loyihalar ustida
+        ishlashingiz haqida qisqa matn yoziladi.</p>
+    </section>
+
+    <section id="projects" class="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Loyihalar</h2>
+      <p>Quyidagi uchta karta namuna; ularni o‘z loyihalaringiz bilan almashtiring.</p>
+      <div class="project-grid">
+        <article class="project-card" aria-labelledby="project-one-title">
+          <h3 id="project-one-title">Birinchi loyiha nomi</h3>
+          <p>Loyihaning maqsadi, sizning vazifangiz va natijasi haqida qisqa tavsif.</p>
+        </article>
+        <article class="project-card" aria-labelledby="project-two-title">
+          <h3 id="project-two-title">Ikkinchi loyiha nomi</h3>
+          <p>Loyihaning maqsadi, sizning vazifangiz va natijasi haqida qisqa tavsif.</p>
+        </article>
+        <article class="project-card" aria-labelledby="project-three-title">
+          <h3 id="project-three-title">Uchinchi loyiha nomi</h3>
+          <p>Loyihaning maqsadi, sizning vazifangiz va natijasi haqida qisqa tavsif.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Bog‘lanish</h2>
+      <p>Savol yoki taklifingizni quyidagi maydonlarga yozishingiz mumkin.</p>
+      <p id="contact-note">Bu demo forma: ma‘lumotlar serverga yuborilmaydi.</p>
+      <form class="contact-form" aria-label="Bog‘lanish formasi" aria-describedby="contact-note">
+        <div class="form-field">
+          <label for="contact-name">Ismingiz</label>
+          <input type="text" id="contact-name" name="name" autocomplete="name" required>
+        </div>
+        <div class="form-field">
+          <label for="contact-email">Email manzilingiz</label>
+          <input type="email" id="contact-email" name="email" autocomplete="email" required>
+        </div>
+        <div class="form-field">
+          <label for="contact-message">Xabaringiz</label>
+          <textarea id="contact-message" name="message" rows="5" required></textarea>
+        </div>
+        <button type="submit" disabled aria-describedby="contact-note">Yuborish</button>
+        <p id="form-status" class="form-status" role="status" aria-live="polite" tabindex="-1" hidden></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Ismingiz Familiyangiz — Shaxsiy portfolio.</p>
+  </footer>
+</body>
+</html>
